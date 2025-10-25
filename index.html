@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Fast-Action Toolkit - Save 10+ Hours Per Week</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .hero {
+            background: white;
+            border-radius: 20px;
+            padding: 50px 40px;
+            margin: 40px 0;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        .trust-badge {
+            display: inline-block;
+            background: #10ac84;
+            color: white;
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 42px;
+            font-weight: 800;
+            color: #1a1a1a;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .headline-benefit {
+            font-size: 24px;
+            color: #2d3436;
+            margin-bottom: 30px;
+            font-weight: 600;
+            line-height: 1.4;
+        }
+
+        .cta-primary {
+            display: block;
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            color: white;
+            padding: 22px 40px;
+            font-size: 22px;
+            font-weight: 700;
+            text-decoration: none;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(79, 172, 254, 0.4);
+            transition: all 0.3s;
+            text-align: center;
+            margin: 35px 0;
+        }
+
+        .cta-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(79, 172, 254, 0.6);
+        }
+
+        .cta-primary:active {
+            transform: translateY(-1px);
+        }
+
+        .trust-line {
+            text-align: center;
+            color: #636e72;
+            font-size: 14px;
+            margin-top: 15px;
+        }
+
+        .time-save-box {
+            background: linear-gradient(135deg, #d4fc79 0%, #96e6a1 100%);
+            border-radius: 12px;
+            padding: 25px;
+            margin: 30px 0;
+            border-left: 5px solid #10ac84;
+            text-align: center;
+        }
+
+        .time-save-box .big-number {
+            font-size: 48px;
+            color: #0a5c3a;
+            margin-bottom: 5px;
+            font-weight: 900;
+            line-height: 1;
+        }
+
+        .time-save-box .subtext {
+            font-size: 18px;
+            color: #0a5c3a;
+            font-weight: 600;
+        }
+
+        .workflows {
+            margin: 40px 0;
+        }
+
+        .workflows h2 {
+            font-size: 28px;
+            margin-bottom: 25px;
+            color: #1a1a1a;
+            font-weight: 700;
+        }
+
+        .workflow-item {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 18px;
+            border-left: 4px solid #4facfe;
+        }
+
+        .workflow-item h3 {
+            font-size: 19px;
+            color: #1a1a1a;
+            margin-bottom: 8px;
+            font-weight: 700;
+        }
+
+        .workflow-item p {
+            font-size: 16px;
+            color: #555;
+            line-height: 1.5;
+        }
+
+        .workflow-item .time-badge {
+            display: inline-block;
+            background: #10ac84;
+            color: white;
+            padding: 4px 10px;
+            border-radius: 6px;
+            font-size: 13px;
+            font-weight: 600;
+            margin-top: 8px;
+        }
+
+        .includes-section {
+            background: #fff9e6;
+            border-radius: 12px;
+            padding: 30px;
+            margin: 35px 0;
+            border: 2px dashed #ffc107;
+        }
+
+        .includes-section h3 {
+            font-size: 24px;
+            margin-bottom: 20px;
+            color: #1a1a1a;
+            font-weight: 700;
+        }
+
+        .includes-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .includes-item {
+            display: flex;
+            align-items: center;
+            font-size: 16px;
+            color: #2d3436;
+        }
+
+        .includes-item .check {
+            color: #10ac84;
+            font-size: 20px;
+            margin-right: 10px;
+            font-weight: bold;
+        }
+
+        .why-section {
+            margin: 35px 0;
+        }
+
+        .why-section h3 {
+            font-size: 24px;
+            margin-bottom: 20px;
+            color: #1a1a1a;
+            font-weight: 700;
+        }
+
+        .benefit-point {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 18px;
+            padding: 18px;
+            background: #f8f9fa;
+            border-radius: 10px;
+        }
+
+        .benefit-point .icon {
+            font-size: 24px;
+            margin-right: 12px;
+            flex-shrink: 0;
+        }
+
+        .benefit-point .text {
+            font-size: 16px;
+            color: #2d3436;
+            line-height: 1.5;
+        }
+
+        .benefit-point .text strong {
+            color: #1a1a1a;
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        .urgency-box {
+            background: #ffe5e5;
+            border: 2px solid #ff6b6b;
+            border-radius: 12px;
+            padding: 25px;
+            margin: 35px 0;
+            text-align: center;
+        }
+
+        .urgency-box h3 {
+            font-size: 22px;
+            color: #c92a2a;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .urgency-box p {
+            font-size: 16px;
+            color: #c92a2a;
+            line-height: 1.5;
+        }
+
+        .format-box {
+            background: #e3f2fd;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 30px 0;
+            text-align: center;
+        }
+
+        .format-box p {
+            font-size: 15px;
+            color: #1565c0;
+            margin: 5px 0;
+        }
+
+        @media (max-width: 768px) {
+            .hero {
+                padding: 35px 25px;
+                margin: 20px 0;
+            }
+
+            h1 {
+                font-size: 32px;
+            }
+
+            .headline-benefit {
+                font-size: 20px;
+            }
+
+            .time-save-box .big-number {
+                font-size: 38px;
+            }
+
+            .time-save-box .subtext {
+                font-size: 16px;
+            }
+
+            .cta-primary {
+                padding: 20px 30px;
+                font-size: 20px;
+            }
+
+            .workflows h2,
+            .includes-section h3,
+            .why-section h3 {
+                font-size: 22px;
+            }
+
+            .workflow-item {
+                padding: 18px;
+            }
+
+            .workflow-item h3 {
+                font-size: 17px;
+            }
+
+            .workflow-item p,
+            .includes-item,
+            .benefit-point .text {
+                font-size: 15px;
+            }
+
+            .includes-section,
+            .urgency-box {
+                padding: 20px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 10px;
+            }
+
+            h1 {
+                font-size: 28px;
+            }
+
+            .headline-benefit {
+                font-size: 18px;
+            }
+
+            .hero {
+                padding: 30px 20px;
+            }
+
+            .cta-primary {
+                font-size: 18px;
+            }
+
+            .time-save-box .big-number {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="hero">
+            <span class="trust-badge">⚡ Instant Download</span>
+            <h1>AI Fast-Action Toolkit</h1>
+            <p class="headline-benefit">Save 10+ Hours Per Week with AI-Powered Workflows</p>
+            <a href="https://elleithy.gumroad.com/l/ebhbwh?wanted=true" class="cta-primary">Get Instant Access Now</a>
+            <p class="trust-line">✨ Instant digital download • 14-page actionable guide • Start today</p>
+            <div class="time-save-box">
+                <div class="big-number">10+</div>
+                <p class="subtext">Hours saved per week using these workflows</p>
+            </div>
+        </div>
+         <div class="workflows">
+                <h2>4 Powerful Workflows Inside:</h2>
+                
+                <div class="workflow-item">
+                    <h3>3-Day Email Blitz</h3>
+                    <p>Convert cold leads with a proven sequence that turns prospects into paying customers automatically</p>
+                    <span class="time-badge">Saves 5 hours/week</span>
+                </div>
+
+                <div class="workflow-item">
+                    <h3>AI Product Descriptions</h3>
+                    <p>Write compelling, conversion-focused copy in 10 minutes instead of spending 2 hours per product</p>
+                    <span class="time-badge">Saves 2 hours per product</span>
+                </div>
+
+                <div class="workflow-item">
+                    <h3>24/7 AI Support Chatbot</h3>
+                    <p>Answer 100+ customer questions automatically while you sleep, eliminating endless support tickets</p>
+                    <span class="time-badge">Saves 8 hours/week</span>
+                </div>
+
+                <div class="workflow-item">
+                    <h3>Content Repurposing Engine</h3>
+                    <p>Turn 1 piece of content into 10+ posts across all platforms in minutes, not hours</p>
+                    <span class="time-badge">Saves 6 hours/week</span>
+                </div>
+            </div>
+        <div class="includes-section">
+            <h3>Each Workflow Includes</h3>
+             <div class="includes-list">
+                    <div class="includes-item">
+                        <span class="check">✓</span>
+                            <span>Step-by-step setup instructions you can follow immediately</span>
+                    </div>
+                    <div class="includes-item">
+                        <span class="check">✓</span>
+                        <span>Specific tool recommendations, ideal for their designated workflow</span>
+                    </div>
+                    <div class="includes-item">
+                        <span class="check">✓</span>
+                        <span>Pro tips and troubleshooting to optimize for maximum results</span>
+                    </div>
+                </div>
+            </div>
+             <div class="why-section">
+                <h3>Why This Toolkit Works:</h3>
+                
+                <div class="benefit-point">
+                    <span class="icon">⚡</span>
+                    <div class="text">
+                        <strong>Actionable, Not Theoretical</strong>
+                        Direct, straightforward steps you can implement today and see results tomorrow.
+                    </div>
+                </div>
+
+                <div class="benefit-point">
+                    <span class="icon">⏱️</span>
+                    <div class="text">
+                        <strong>Massive Time Savings</strong>
+                        Automate repetitive tasks that eat your day so you can focus on high-impact work that grows your business.
+                    </div>
+                </div>
+
+                <div class="benefit-point">
+                    <span class="icon">📈</span>
+                    <div class="text">
+                        <strong>Built For Results</strong>
+                        Every workflow drives measurable outcomes: more engagement, higher conversions, increased revenue.
+                    </div>
+                </div>
+            </div>
+            <div class="urgency-box">
+                <h3>⚠️ Stop Wasting Time on Manual Work</h3>
+                <p>Every week you delay is another 10+ hours lost to tedious tasks. Your competitors are already automating. Get the toolkit and take control of your time today.</p>
+            </div>
+            <a href="https://elleithy.gumroad.com/l/ebhbwh?wanted=true" class="cta-primary">Download The Toolkit Now</a>
+            <p class="trust-line"> ✨ One-time payment • Lifetime access • Instant delivery</p>
+            <div class="format-box">
+                <p>📥 Format: PDF (14 pages)</p>
+                <p>💻 Access: Instant download after purchase</p>
+                <p>🔒 Secure payment via Gumroad</p>
+                </div >
+        </div>
+    </div>
+</body>
+</html>
